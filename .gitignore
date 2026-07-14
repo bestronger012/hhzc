@@ -1,0 +1,31 @@
+# Codex local workspace
+.agents/
+.codex/
+outputs/
+work/
+
+# HPM SDK / CMake build outputs
+build/
+out/
+cmake-build-*/
+generated/
+
+# Firmware artifacts
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+*.o
+*.obj
+*.a
+*.lib
+
+# Local editor and OS files
+.vscode/
+.idea/
+*.user
+*.suo
+Thumbs.db
+Desktop.ini
+
