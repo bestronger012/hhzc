@@ -1,0 +1,5 @@
+[submodule "third_party/hpm_sdk"]
+	path = third_party/hpm_sdk
+	url = https://github.com/hpmicro/hpm_sdk.git
+	branch = main
+	shallow = true

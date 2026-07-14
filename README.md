@@ -12,6 +12,7 @@ HPM FAE daily repository for HPM SDK based development, debug notes, reusable ex
 | `cases/` | Customer issue records and troubleshooting summaries. |
 | `templates/` | Reusable Markdown templates for cases and application notes. |
 | `assets/` | Images, diagrams, captures, and other supporting files. |
+| `third_party/hpm_sdk` | Official HPM SDK submodule pinned to a specific commit. |
 
 ## Common Workflow
 
@@ -27,3 +28,18 @@ HPM FAE daily repository for HPM SDK based development, debug notes, reusable ex
 - Customer case: `cases/YYYYMMDD_<customer-or-topic>.md`
 - Example note: `examples/<chip-or-board>_<module>_<demo>.md`
 
+## SDK Version Pinning
+
+This repository tracks the official HPM SDK as a Git submodule under `third_party/hpm_sdk`.
+
+For each case or experiment, record the SDK commit hash used for debugging. To initialize the SDK checkout locally:
+
+```bash
+git submodule update --init --depth 1 third_party/hpm_sdk
+```
+
+If full SDK history is needed for bisecting or deep comparison:
+
+```bash
+git -C third_party/hpm_sdk fetch --unshallow
+```
